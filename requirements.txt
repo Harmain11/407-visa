@@ -1,0 +1,5 @@
+Flask
+openai==0.28.0
+pdf2docx
+python-docx
+streamlit

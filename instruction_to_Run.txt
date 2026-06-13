@@ -1,0 +1,31 @@
+Running the Application
+1. Download Required Software
+Anaconda Navigator: Download and install Anaconda to manage Python environments easily.
+Python (3.8+): Download and install the latest Python version if not using Anaconda.
+VS Code: Install VS Code for editing and running Python scripts efficiently.
+
+
+2. Install and Set Up Python Environment
+If using Anaconda, create a new environment:
+conda create --name streamlit-env python=3.8  
+conda activate streamlit-env
+
+If using standard Python, create a virtual environment:
+python -m venv venv
+source venv/bin/activate  # macOS/Linux  
+venv\Scripts\activate  # Windows  
+
+
+3. Clone the Repository (If Using GitHub)
+git clone https://github.com/your-repo/streamlit-app.git  
+cd streamlit-app
+
+4. Install Dependencies
+pip install -r requirements.txt
+
+5. Run the Streamlit App
+streamlit run app.py
+
+6. Access the App
+Open the displayed local URL (e.g., http://localhost:8501) in your browser.
+
